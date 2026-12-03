@@ -84,7 +84,7 @@
     {
         "ID": "sporegalacticadventures",
         "Name": "Spore: Galactic Adventures",
-        "Engine": "RenderWare",
+        "Engine": "SporeEngine",
         "Executable": "SporebinEP1\\SporeApp.exe",
         "CoverURL": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/24720/library_600x900.jpg",
         "Dependencies": [
